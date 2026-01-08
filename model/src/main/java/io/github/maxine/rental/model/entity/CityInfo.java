@@ -5,7 +5,13 @@ import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Data;
 
-@Schema(description = "城市信息表")
+/**
+ * Japan rental domain adaptation (MVP)
+ * 
+ * 城市信息实体类（日本业务场景：市区町村）
+ * 在日本租赁业务中，此表用于存储市区町村（如：新宿区、渋谷区、横浜市等）信息
+ */
+@Schema(description = "城市信息表（日本业务场景：市区町村）")
 @TableName(value = "city_info")
 @Data
 public class CityInfo extends BaseEntity {

@@ -4,6 +4,8 @@ import com.baomidou.mybatisplus.annotation.EnumValue;
 import com.fasterxml.jackson.annotation.JsonValue;
 
 /**
+ * Japan rental domain adaptation (MVP)
+ * 
  * 身份證件類型枚舉
  * <p>
  * 用於標識外國人入居者的身份證件類型，支持護照、在留卡等外國人證件。

@@ -12,6 +12,12 @@ import lombok.Data;
 import java.math.BigDecimal;
 import java.util.Date;
 
+/**
+ * Japan rental domain adaptation (MVP)
+ * 
+ * 租约信息实体类
+ * 已适配日本租赁业务场景，支持外国人入居者身份信息管理
+ */
 @Schema(description = "租约信息表")
 @TableName(value = "lease_agreement")
 @Data

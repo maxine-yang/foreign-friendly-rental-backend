@@ -3,6 +3,12 @@ package io.github.maxine.rental.model.enums;
 import com.baomidou.mybatisplus.annotation.EnumValue;
 import com.fasterxml.jackson.annotation.JsonValue;
 
+/**
+ * Japan rental domain adaptation (MVP)
+ * 
+ * 租约状态枚举
+ * 已扩展支持日本租赁业务中的审查流程状态（REVIEWING, REVIEW_APPROVED, REVIEW_REJECTED）
+ */
 public enum LeaseStatus implements BaseEnum {
 
     SIGNING(1, "签约待确认"),

@@ -5,7 +5,13 @@ import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Data;
 
-@Schema(description = "省份信息表")
+/**
+ * Japan rental domain adaptation (MVP)
+ * 
+ * 省份信息实体类（日本业务场景：都道府県）
+ * 在日本租赁业务中，此表用于存储都道府県（如：東京都、大阪府、北海道等）信息
+ */
+@Schema(description = "省份信息表（日本业务场景：都道府県）")
 @TableName(value = "province_info")
 @Data
 public class ProvinceInfo extends BaseEntity {

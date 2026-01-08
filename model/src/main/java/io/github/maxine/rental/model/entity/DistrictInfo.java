@@ -5,6 +5,12 @@ import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Data;
 
+/**
+ * Japan rental domain adaptation (MVP)
+ * 
+ * 地区信息实体类
+ * 在日本租赁业务中，此表用于存储更细粒度的地区信息（如：町、丁目等）
+ */
 @Schema(description = "地区信息表")
 @TableName(value = "district_info")
 @Data
